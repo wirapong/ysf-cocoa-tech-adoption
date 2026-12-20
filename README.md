@@ -195,7 +195,7 @@ If you use this code, results, or findings, please cite:
 ```bibtex
 @article{lunrasri2026cocoa,
   title   = {Factors Influencing Behavioral Intention and Use Behavior Toward a Spatial Precision Agriculture System for Cocoa Cultivation Among Young Smart Farmers in Thailand: A PLS-SEM Approach},
-  author  = {Lunrasri, Tassanee, Lan Thi Nguyen, and Chansanam, Wirapong},
+  author  = {Lunrasri, Tassanee, Nguyen, Lan Thi, and Chansanam, Wirapong},
   journal = {[Journal Name]},
   year    = {2026},
   doi     = {[DOI]},
