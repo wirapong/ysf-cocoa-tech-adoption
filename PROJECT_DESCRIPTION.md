@@ -14,6 +14,7 @@
 |------|------|-------------|
 | **Tassanee Lunrasri** (ทัศนีย์ ลุนราศรี) | PhD Candidate | Faculty of Informatics, Khon Kaen University |
 | **Assoc. Prof. Dr. Wirapong Chansanam** (รศ.ดร.วิระพงศ์ จันท์สนาม) | Doctoral Supervisor | Faculty of Informatics, Khon Kaen University |
+| **Asst. Prof. Lan Nguyen Thi** | Co-Supervisor / Co-Researcher | Faculty of Humanities and Social Science, Khon Kaen University |
 
 **Institution:** คณะสารสนเทศศาสตร์ มหาวิทยาลัยขอนแก่น (Faculty of Informatics, Khon Kaen University, Khon Kaen 40002, Thailand)
 
@@ -98,6 +99,26 @@ The Unified Theory of Acceptance and Use of Technology 2 (UTAUT2) was selected a
 | Dominant UB predictor | **BI** (β = 0.806, f² = 1.005) |
 
 Compatibility with existing farming practices and habitual use of digital tools are the most powerful drivers of spatial precision agriculture adoption among Thai YSFs.
+
+---
+
+## Ethical Approval and IRB Information
+
+| Field | Details |
+|-------|---------|
+| **Committee** | Khon Kaen University Ethics Committee for Human Research (KKUEC), Panel 3 |
+| **Reference No.** | KKU 660201.2.3/1305 |
+| **Date of Approval Letter** | 1 April 2026 |
+| **Protocol No.** | HE693145 |
+| **Decision** | Exemption Determination under Regulation 6.2 (survey procedures) |
+| **KKUEC Meeting** | Meeting 9/2569, 26 March 2026, Agenda 3.3.05 |
+| **Acting Chairman** | Assoc. Prof. Poranee Sirichote, Panel 3 |
+| **Committee Contact** | eckku@kku.ac.th |
+| **Center** | Center for Ethics in Human Research, 17th floor, Sor Vor 1 Building, Faculty of Medicine, Khon Kaen University, 123 Mittraphap Road, Khon Kaen 40002, Thailand · Tel: +66-43-366621-3 |
+
+The KKUEC determined that this study meets the criteria of Exemption Determination Regulation 6.2: *"Research that only includes interactions involving educational tests (cognitive, diagnostic, aptitude, achievement), survey procedures, interview procedures, or observation of public behavior."*
+
+The raw survey dataset is not publicly shared in compliance with the informed consent conditions and ethics regulations under which the study was conducted. Researchers requiring access may contact the corresponding author (wirach@kku.ac.th).
 
 ---
 
