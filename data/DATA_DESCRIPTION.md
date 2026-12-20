@@ -21,7 +21,7 @@ Khon Kaen 40002, Thailand
 **PhD Candidate:**  
 Tassanee Lunrasri (ทัศนีย์ ลุนราศรี)  
 Faculty of Informatics, Khon Kaen University  
-📧 [tassanee's institutional email]
+*(please use the supervisor's email below for initial contact)*
 
 Your request should include:
 1. Your name, affiliation, and institutional email address
@@ -49,7 +49,7 @@ Your request should include:
 
 ## Privacy and Ethics
 
-All data were collected with participants' voluntary informed consent in accordance with the Declaration of Helsinki. The dataset contains no personally identifiable information; respondents are identified only by sequential reference numbers (`N_Ref_Org`). Data collection and storage comply with the ethical approval conditions specified by the ethics committee.
+All data were collected with participants' voluntary informed consent in accordance with the Declaration of Helsinki. The dataset contains no personally identifiable information; respondents are identified only by sequential reference numbers (`N_Ref_Org`). Data collection and storage comply with the conditions of the KKUEC Exemption Determination (Ref. KKU 660201.2.3/1305, Protocol HE693145, dated 1 April 2026). The exemption was determined at KKUEC meeting 9/2569, 26 March 2026.
 
 The restriction on open data sharing reflects the ethics approval conditions under which participants' consent was obtained and is not an indication of data quality or completeness. Summary-level results (means, standard deviations, reliability indices, path coefficients, and bootstrap intervals) are reported in full in the published manuscript and in the `../results/` directory of this repository.
 
