@@ -16,9 +16,13 @@ authors:
   - family-names: "Chansanam"
     given-names: "Wirapong"
     affiliation: "Faculty of Informatics, Khon Kaen University, Thailand"
+  - family-names: "Nguyen"
+    given-names: "Lan Thi"
+    affiliation: "Faculty of Humanities and Social Science, Khon Kaen University, Thailand"
 repository-code: "https://github.com/wirapong/ysf-cocoa-tech-adoption"
 url: "https://github.com/wirapong/ysf-cocoa-tech-adoption"
 license: CC-BY-4.0
+ethics-approval: "KKU 660201.2.3/1305 — KKUEC, 1 April 2026 (Protocol HE693145)"
 keywords:
   - precision-agriculture
   - cocoa
