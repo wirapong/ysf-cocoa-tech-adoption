@@ -1,10 +1,41 @@
 # Data Dictionary — YSF Cocoa Precision Agriculture Survey
 
-## File Information
+## ⚠️ Data Access Notice
+
+The raw survey dataset supporting this study is **not publicly available** in this repository in compliance with the requirements of the human research ethics approval governing this project. The ethics committee's conditions of approval prohibit open dissemination of participant-level survey data.
+
+**Researchers who wish to access the dataset for replication or secondary analysis may submit a formal data access request to the corresponding author** (see [Data Access Request](#data-access-request) below). Requests will be evaluated individually against the ethics approval conditions and applicable data protection regulations.
+
+---
+
+## Data Access Request
+
+To request access to the survey dataset, please contact:
+
+**Corresponding Author:**  
+Assoc. Prof. Dr. Wirapong Chansanam (รศ.ดร.วิระพงศ์ จันท์สนาม)  
+Faculty of Informatics, Khon Kaen University  
+Khon Kaen 40002, Thailand  
+📧 wirach@kku.ac.th
+
+**PhD Candidate:**  
+Tassanee Lunrasri (ทัศนีย์ ลุนราศรี)  
+Faculty of Informatics, Khon Kaen University  
+📧 [tassanee's institutional email]
+
+Your request should include:
+1. Your name, affiliation, and institutional email address
+2. A brief description of the intended use of the data (e.g., replication, meta-analysis, secondary research)
+3. Confirmation that your use will comply with the original ethics approval conditions
+4. Any applicable ethics approval from your own institution, if required
+
+---
+
+## File Information (Dataset Description)
 
 | Attribute | Value |
 |-----------|-------|
-| Filename | `dataset.xlsx` |
+| Filename | `dataset.xlsx` *(restricted — not publicly available)* |
 | Sheet name | `Data_for_analysis` |
 | Observations (rows) | **331** |
 | Variables (columns) | **34** (1 ID + 33 items) |
@@ -14,13 +45,19 @@
 | Sampling strategy | Purposive sampling — YSFs from cocoa-growing provinces across 6 regions of Thailand |
 | Missing values | None — all 331 responses are complete |
 
+---
+
 ## Privacy and Ethics
 
-The dataset contains **no personally identifiable information**. Respondents are identified only by sequential reference numbers (`N_Ref_Org`). All participants provided voluntary informed consent prior to completing the questionnaire. The study was conducted in accordance with the Declaration of Helsinki.
+All data were collected with participants' voluntary informed consent in accordance with the Declaration of Helsinki. The dataset contains no personally identifiable information; respondents are identified only by sequential reference numbers (`N_Ref_Org`). Data collection and storage comply with the ethical approval conditions specified by the ethics committee.
+
+The restriction on open data sharing reflects the ethics approval conditions under which participants' consent was obtained and is not an indication of data quality or completeness. Summary-level results (means, standard deviations, reliability indices, path coefficients, and bootstrap intervals) are reported in full in the published manuscript and in the `../results/` directory of this repository.
 
 ---
 
 ## Variable List
+
+The codebook below describes all 34 variables in the dataset to support transparency and replication planning.
 
 ### Administrative Variable
 
@@ -32,8 +69,7 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 1: Performance Expectancy (PE)
 
-**Definition:** The degree to which a farmer believes that using the Spatial Precision Agriculture (SPA) system will help improve job performance in cocoa cultivation.
-
+**Definition:** The degree to which a farmer believes that using the Spatial Precision Agriculture (SPA) system will help improve job performance in cocoa cultivation.  
 **Reference:** Venkatesh et al. (2012)
 
 | Item | Description |
@@ -46,8 +82,7 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 2: Effort Expectancy (EE)
 
-**Definition:** The degree of ease associated with using the SPA system.
-
+**Definition:** The degree of ease associated with using the SPA system.  
 **Reference:** Venkatesh et al. (2012)
 
 | Item | Description |
@@ -60,8 +95,7 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 3: Social Influence (SI)
 
-**Definition:** The degree to which important referents (family, peers, extension officers) believe the farmer should use the SPA system.
-
+**Definition:** The degree to which important referents believe the farmer should use the SPA system.  
 **Reference:** Venkatesh et al. (2012)
 
 | Item | Description |
@@ -74,8 +108,7 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 4: Facilitating Conditions (FC)
 
-**Definition:** The degree to which organizational and technical infrastructure exists to support the use of the SPA system (internet, devices, technical support).
-
+**Definition:** The degree to which organizational and technical infrastructure exists to support system use.  
 **Reference:** Venkatesh et al. (2012)
 
 | Item | Description |
@@ -88,8 +121,7 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 5: Hedonic Motivation (HM)
 
-**Definition:** The fun or enjoyment derived from using the SPA system.
-
+**Definition:** The fun or enjoyment derived from using the SPA system.  
 **Reference:** Venkatesh et al. (2012)
 
 | Item | Description |
@@ -102,8 +134,7 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 6: Price Value (PV)
 
-**Definition:** The farmers' cognitive trade-off between the perceived benefits of using the SPA system and the monetary cost.
-
+**Definition:** The farmers' cognitive trade-off between the perceived benefits and the monetary cost of the SPA system.  
 **Reference:** Venkatesh et al. (2012)
 
 | Item | Description |
@@ -116,8 +147,7 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 7: Habit (HB)
 
-**Definition:** The degree to which using spatial/precision technologies in farming has become automatic behavior for the farmer.
-
+**Definition:** The degree to which using spatial/precision technologies in farming has become automatic behavior.  
 **Reference:** Venkatesh et al. (2012)
 
 | Item | Description |
@@ -130,8 +160,7 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 8: Trust (TR) — UTAUT2 Extension
 
-**Definition:** The farmer's confidence in the accuracy, security, and reliability of the SPA system's data and outputs.
-
+**Definition:** The farmer's confidence in the accuracy, security, and reliability of the SPA system.  
 **Theoretical basis:** McKnight et al. (2002); extended to agricultural SPA context
 
 | Item | Description |
@@ -144,9 +173,8 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 9: Compatibility (CP) — UTAUT2 Extension
 
-**Definition:** The degree to which using the SPA system is perceived to be consistent with the farmer's existing values, needs, and farming practices.
-
-**Theoretical basis:** Rogers (1995) Diffusion of Innovations; extended to SPA adoption
+**Definition:** The degree to which the SPA system is consistent with the farmer's existing values, needs, and practices.  
+**Theoretical basis:** Rogers (1995) Diffusion of Innovations
 
 | Item | Description |
 |------|-------------|
@@ -158,8 +186,7 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 10: Behavioral Intention (BI) — Endogenous
 
-**Definition:** The strength of the farmer's intention to use the SPA system in cocoa cultivation in the future.
-
+**Definition:** The strength of the farmer's intention to use the SPA system in cocoa cultivation.  
 **Reference:** Venkatesh et al. (2012)
 
 | Item | Description |
@@ -172,8 +199,7 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ### Construct 11: Use Behavior (UB) — Endogenous (Final Outcome)
 
-**Definition:** The farmer's actual use of the SPA system for cocoa cultivation activities.
-
+**Definition:** The farmer's actual use of the SPA system for cocoa cultivation activities.  
 **Reference:** Venkatesh et al. (2012)
 
 | Item | Description |
@@ -196,39 +222,19 @@ The dataset contains **no personally identifiable information**. Respondents are
 
 ---
 
-## Structural Model Paths
+## Available Summary Results
 
-| Hypothesis | Path | Direction |
-|------------|------|-----------|
-| H1 | PE → BI | Positive |
-| H2 | EE → BI | Positive |
-| H3 | SI → BI | Positive |
-| H4 | FC → BI | Positive |
-| H5 | HM → BI | Positive |
-| H6 | PV → BI | Positive |
-| H7 | HB → BI | Positive |
-| H8 | TR → BI | Positive |
-| H9 | CP → BI | Positive |
-| H10 | FC → UB | Positive |
-| H11 | HB → UB | Positive |
-| H12 | BI → UB | Positive |
+Although the raw dataset cannot be shared openly, the following aggregate and model-level outputs are available in the `../results/` directory:
 
----
-
-## Descriptive Statistics Summary
-
-| Construct | Items | Mean Range | SD Range |
-|-----------|-------|-----------|---------|
-| PE | PE1–PE3 | 3.98–4.11 | 0.70–0.82 |
-| EE | EE1–EE3 | 3.95–4.09 | 0.71–0.80 |
-| SI | SI1–SI3 | 3.91–4.07 | 0.74–0.83 |
-| FC | FC1–FC3 | 3.89–4.03 | 0.73–0.84 |
-| HM | HM1–HM3 | 3.97–4.15 | 0.71–0.82 |
-| PV | PV1–PV3 | 3.70–3.92 | 0.72–0.85 |
-| HB | HB1–HB3 | 3.85–4.02 | 0.76–0.88 |
-| TR | TR1–TR3 | 3.98–4.12 | 0.72–0.83 |
-| CP | CP1–CP3 | 3.78–3.99 | 0.71–0.84 |
-| BI | BI1–BI3 | 3.95–4.10 | 0.73–0.85 |
-| UB | UB1–UB3 | 3.82–4.00 | 0.71–0.83 |
-
-> *See `../results/01_descriptive_stats.csv` for exact item-level statistics.*
+| File | Contents |
+|------|----------|
+| `01_descriptive_stats.csv` | Item-level means and standard deviations (N = 331) |
+| `02_outer_loadings.csv` | Outer loadings for all 33 items |
+| `03_reliability_AVE.csv` | Cronbach's α, ρA, ρC, AVE per construct |
+| `04_htmt.csv` | HTMT discriminant validity matrix |
+| `05_paths_R2.csv` | Structural path coefficients and R² |
+| `06_vif.csv` | Variance Inflation Factors |
+| `07_f2.csv` | Cohen's f² effect sizes |
+| `08_boot_paths.csv` | Bootstrapped paths (β, SE, t, 95% CI, p-value) |
+| `09_boot_loadings.csv` | Bootstrapped outer loadings |
+| `10_boot_htmt.csv` | Bootstrapped HTMT ratios |
