@@ -14,14 +14,14 @@ To request access to the survey dataset, please contact:
 
 **Corresponding Author:**  
 Assoc. Prof. Dr. Wirapong Chansanam (รศ.ดร.วิระพงศ์ จันท์สนาม)  
-Faculty of Informatics, Khon Kaen University  
+Faculty of Humanities and Social Sciences, Khon Kaen University  
 Khon Kaen 40002, Thailand  
 📧 wirach@kku.ac.th
 
 **PhD Candidate:**  
 Tassanee Lunrasri (ทัศนีย์ ลุนราศรี)  
 Faculty of Informatics, Khon Kaen University  
-*(please use the supervisor's email below for initial contact)*
+📧 tassanee.l@kkumail.com
 
 Your request should include:
 1. Your name, affiliation, and institutional email address
