@@ -15,7 +15,7 @@
 |------|------|-------------|
 | PhD Candidate | **Tassanee Lunrasri** (ทัศนีย์ ลุนราศรี) | Faculty of Humanities and Social Sciences, Khon Kaen University, Thailand |
 | Supervisor | **Assoc. Prof. Dr. Wirapong Chansanam** (รศ.ดร.วิระพงศ์ จันท์สนาม) | Faculty of Humanities and Social Sciences, Khon Kaen University, Thailand |
-
+| Co-Supervisor | **Asst. Prof. Dr. Lan Thi Nguyen** | Faculty of Humanities and Social Sciences, Khon Kaen University, Thailand |
 ---
 
 ## Abstract
@@ -45,10 +45,15 @@ Assoc. Prof. Dr. Wirapong Chansanam (รศ.ดร.วิระพงศ์ จ�
 Faculty of Humanities and Social Sciences, Khon Kaen University  
 Khon Kaen 40002, Thailand  
 📧 wirach@kku.ac.th
-
+**Co-Author:**  
+Asst. Prof. Dr. Lan Thi Nguyen
+Faculty of Humanities and Social Sciences, Khon Kaen University  
+Khon Kaen 40002, Thailand  
+📧 nguyenth@kku.ac.th
 **PhD Candidate:**  
 Tassanee Lunrasri (ทัศนีย์ ลุนราศรี)  
 Faculty of Humanities and Social Sciences, Khon Kaen University
+📧 tassanee.l@kkumail.com
 
 Your request should include: (1) name, affiliation, and institutional email; (2) intended use of the data; (3) confirmation of compliance with the original ethics approval conditions; and (4) any applicable institutional ethics clearance.
 
