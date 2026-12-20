@@ -14,7 +14,7 @@
 |------|------|-------------|
 | **Tassanee Lunrasri** (ทัศนีย์ ลุนราศรี) | PhD Candidate | Faculty of Humanities and Social Sciences, Khon Kaen University |
 | **Assoc. Prof. Dr. Wirapong Chansanam** (รศ.ดร.วิระพงศ์ จันท์สนาม) | Doctoral Supervisor | Faculty of Humanities and Social Sciences, Khon Kaen University |
-| **Asst. Prof. Lan Thi Nguyen** | Co-Supervisor / Co-Researcher | Faculty of Humanities and Social Science, Khon Kaen University |
+| **Asst. Prof. Dr. Lan Thi Nguyen** | Co-Supervisor / Co-Researcher | Faculty of Humanities and Social Science, Khon Kaen University |
 
 **Institution:** คณะมนุษยศาสตร์และสังคมศาสตร์ มหาวิทยาลัยขอนแก่น (Faculty of Humanities and Social Sciences, Khon Kaen University, Khon Kaen 40002, Thailand)
 
