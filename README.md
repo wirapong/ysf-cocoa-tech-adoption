@@ -48,6 +48,7 @@ Khon Kaen 40002, Thailand
 
 **Co-Author:**  
 Asst. Prof. Dr. Lan Thi Nguyen
+
 Faculty of Humanities and Social Sciences, Khon Kaen University  
 Khon Kaen 40002, Thailand  
 📧 nguyenth@kku.ac.th
