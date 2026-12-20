@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this dataset or analysis code, please cite it as below."
+title: "YSF Cocoa Technology Adoption — Research Data and Analysis Code"
+version: "1.0.0"
+date-released: "2026-12-20"
+abstract: >
+  Research data and PLS-SEM analysis code for the study of factors influencing
+  behavioral intention and use behavior toward a spatial precision agriculture
+  system for cocoa cultivation among Young Smart Farmers (YSF) in Thailand.
+  The extended UTAUT2 model (n = 331) explains 74.8% of variance in behavioral
+  intention and 72.9% in use behavior.
+authors:
+  - family-names: "Lunrasri"
+    given-names: "Tassanee"
+    affiliation: "Faculty of Informatics, Khon Kaen University, Thailand"
+  - family-names: "Chansanam"
+    given-names: "Wirapong"
+    affiliation: "Faculty of Informatics, Khon Kaen University, Thailand"
+repository-code: "https://github.com/wirapong/ysf-cocoa-tech-adoption"
+url: "https://github.com/wirapong/ysf-cocoa-tech-adoption"
+license: CC-BY-4.0
+keywords:
+  - precision-agriculture
+  - cocoa
+  - UTAUT2
+  - PLS-SEM
+  - technology-adoption
+  - Young-Smart-Farmer
+  - Thailand
+  - behavioral-intention
+  - trust
+  - compatibility
+preferred-citation:
+  type: article
+  title: >
+    Factors Influencing Behavioral Intention and Use Behavior Toward a Spatial
+    Precision Agriculture System for Cocoa Cultivation Among Young Smart Farmers
+    in Thailand: A PLS-SEM Approach
+  authors:
+    - family-names: "Lunrasri"
+      given-names: "Tassanee"
+    - family-names: "Chansanam"
+      given-names: "Wirapong"
+  year: 2026
+  journal: "[Journal Name]"
+  doi: "[DOI — to be assigned upon publication]"
