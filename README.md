@@ -20,7 +20,37 @@
 
 ## Abstract
 
-Spatial precision agriculture (SPA) technologies hold considerable promise for improving the productivity and sustainability of cocoa cultivation in Thailand. This study examined the factors influencing behavioral intention (BI) and use behavior (UB) toward a SPA system for cocoa cultivation among Young Smart Farmers (YSFs) in Thailand, extending the Unified Theory of Acceptance and Use of Technology 2 (UTAUT2) framework with Trust (TR) and Compatibility (CP). A quantitative cross-sectional survey was conducted with 331 YSFs registered with the Department of Agricultural Extension (DoAE) from cocoa-growing provinces spanning six regions of Thailand. The instrument comprised 33 reflective items across 11 constructs on a five-point Likert scale. PLS-SEM was performed using the `seminr` package (R 4.6.0) with 5,000 bootstrap resamples. The model explained 74.8% of the variance in BI (R² = 0.748) and 72.9% of the variance in UB (R² = 0.729). Seven of twelve hypotheses were supported: Performance Expectancy (β = 0.251, *p* = 0.034), Hedonic Motivation (β = 0.280, *p* = 0.012), Habit (β = 0.344, *p* = 0.016), Trust (β = 0.189, *p* = 0.009), and Compatibility (β = 0.318, *p* < 0.001) positively predicted BI; Facilitating Conditions directly supported UB (β = 0.115, *p* = 0.021); and BI strongly predicted UB (β = 0.806, *p* < 0.001). Compatibility and Habit emerged as the strongest drivers of adoption intention.
+Spatial precision agriculture (SPA) technologies hold considerable promise for improving the productivity and sustainability of cocoa cultivation in Thailand. This study examined the factors influencing behavioral intention (BI) and use behavior (UB) toward a SPA system for cocoa cultivation among Young Smart Farmers (YSFs) in Thailand, extending the Unified Theory of Acceptance and Use of Technology 2 (UTAUT2) framework with Trust (TR) and Compatibility (CP). A quantitative cross-sectional survey was conducted with 331 YSFs registered with the Department of Agricultural Extension (DoAE) from cocoa-growing provinces spanning six regions of Thailand. The instrument comprised 33 reflective items across 11 constructs on a five-point Likert scale. PLS-SEM was performed using the `seminr` package (R 4.6.0) with 5,000 bootstrap resamples. The model explained 74.8% of the variance in BI (R² = 0.748) and 72.9% of the variance in UB (R² = 0.729). Seven of twelve hypotheses were supported: Performance Expectancy (β = 0.251, *p* = 0.034), Hedonic Motivation (β = 0.280, *p* = 0.012), Habit (β = 0.344, *p* = 0.016), Trust (β = 0.189, *p* = 0.009), and Compatibility (β = 0.318, *p* < 0.001) positively predicted BI; Facilitating Conditions directly supported UB (β = 0.115, *p* = 0.021); and BI strongly predicted UB (β = 0.806, *p* < 0.001).
+
+---
+
+## ⚠️ Data Availability
+
+**The raw survey dataset is not publicly available in this repository.**
+
+In compliance with the conditions of the human research ethics approval governing this study, participant-level survey data cannot be openly disseminated. This restriction reflects the terms under which participants' consent was obtained and applicable data protection obligations.
+
+**Researchers requiring access to the dataset** for replication or secondary analysis may submit a formal request to the corresponding author (see [Data Access Request](#data-access-request)). All other research outputs—analysis code, bootstrapped results, and the manuscript draft—are openly available in this repository.
+
+A full codebook describing all 34 variables in the dataset is provided in [`data/DATA_DESCRIPTION.md`](data/DATA_DESCRIPTION.md).
+
+---
+
+## Data Access Request
+
+To request access to the survey dataset, please contact:
+
+**Corresponding Author:**  
+Assoc. Prof. Dr. Wirapong Chansanam (รศ.ดร.วิระพงศ์ จันท์สนาม)  
+Faculty of Informatics, Khon Kaen University  
+Khon Kaen 40002, Thailand  
+📧 wirach@kku.ac.th
+
+**PhD Candidate:**  
+Tassanee Lunrasri (ทัศนีย์ ลุนราศรี)  
+Faculty of Informatics, Khon Kaen University
+
+Your request should include: (1) name, affiliation, and institutional email; (2) intended use of the data; (3) confirmation of compliance with the original ethics approval conditions; and (4) any applicable institutional ethics clearance.
 
 ---
 
@@ -29,23 +59,23 @@ Spatial precision agriculture (SPA) technologies hold considerable promise for i
 ```
 ysf-cocoa-tech-adoption/
 ├── README.md                          # This file
-├── LICENSE                            # CC BY 4.0 (data & manuscript) / MIT (code)
+├── LICENSE                            # MIT (code) / CC BY 4.0 (results & manuscript)
 ├── CITATION.cff                       # Machine-readable citation
 ├── PROJECT_DESCRIPTION.md             # Full research project background
 ├── data/
-│   ├── dataset.xlsx                   # Anonymized survey dataset (n = 331)
-│   └── DATA_DESCRIPTION.md            # Codebook / data dictionary
+│   ├── DATA_DESCRIPTION.md            # Full codebook — all 34 variables described
+│   └── [dataset.xlsx not available]   # Restricted per ethics approval — request via email
 ├── analysis/
 │   └── pls_sem_analysis.R             # Complete PLS-SEM R analysis script
 ├── results/
-│   ├── 01_descriptive_stats.csv       # Item means and SDs
+│   ├── 01_descriptive_stats.csv       # Item means and SDs (n = 331)
 │   ├── 02_outer_loadings.csv          # Outer loadings (measurement model)
 │   ├── 03_reliability_AVE.csv         # Reliability and convergent validity (α, ρA, ρC, AVE)
 │   ├── 04_htmt.csv                    # HTMT discriminant validity matrix
 │   ├── 05_paths_R2.csv                # Structural path coefficients and R²
 │   ├── 06_vif.csv                     # Variance Inflation Factors
-│   ├── 07_f2.csv                      # Effect sizes (Cohen's f²)
-│   ├── 08_boot_paths.csv              # Bootstrapped path coefficients (5,000 resamples)
+│   ├── 07_f2.csv                      # Cohen's f² effect sizes
+│   ├── 08_boot_paths.csv              # Bootstrapped paths (5,000 resamples)
 │   ├── 09_boot_loadings.csv           # Bootstrapped outer loadings
 │   └── 10_boot_htmt.csv               # Bootstrapped HTMT ratios
 └── manuscript/
@@ -56,7 +86,7 @@ ysf-cocoa-tech-adoption/
 
 ## Theoretical Framework
 
-This study applies an extended **UTAUT2** (Venkatesh, Thong, & Xu, 2012) framework. The original seven constructs—Performance Expectancy (PE), Effort Expectancy (EE), Social Influence (SI), Facilitating Conditions (FC), Hedonic Motivation (HM), Price Value (PV), and Habit (HB)—are supplemented with two domain-specific extensions: **Trust (TR)** and **Compatibility (CP)**, reflecting the unique characteristics of spatial data-driven agricultural technologies.
+This study applies an extended **UTAUT2** (Venkatesh, Thong, & Xu, 2012) framework. The original seven constructs—Performance Expectancy (PE), Effort Expectancy (EE), Social Influence (SI), Facilitating Conditions (FC), Hedonic Motivation (HM), Price Value (PV), and Habit (HB)—are supplemented with two domain-specific extensions: **Trust (TR)** and **Compatibility (CP)**.
 
 ### Constructs and Hypotheses
 
@@ -78,16 +108,14 @@ This study applies an extended **UTAUT2** (Venkatesh, Thong, & Xu, 2012) framewo
 
 ## Key Results
 
-### Model Fit
+### Model Explanatory Power
 
 | Endogenous Construct | R² | Adjusted R² |
-|---------------------|-----|------------|
+|----------------------|----|-------------|
 | Behavioral Intention (BI) | **0.748** | 0.738 |
 | Use Behavior (UB) | **0.729** | 0.724 |
 
-### Measurement Model
-
-All 11 constructs passed psychometric thresholds:
+### Measurement Model — All Constructs Met Thresholds ✅
 
 | Construct | Cronbach's α | ρA | ρC | AVE |
 |-----------|-------------|-----|-----|-----|
@@ -105,10 +133,10 @@ All 11 constructs passed psychometric thresholds:
 
 Discriminant validity: HTMT maximum = 0.846 (threshold < 0.90) ✅
 
-### Hypothesis Testing Summary (7/12 Supported)
+### Hypothesis Testing (7/12 Supported)
 
 | H | Path | β | t | p-value | f² | Decision |
-|---|------|---|---|---------|-----|---------|
+|---|------|---|---|---------|-----|----------|
 | H1 | PE → BI | 0.251 | 2.12 | 0.034 | 0.102 | ✅ Supported |
 | H2 | EE → BI | −0.169 | 1.66 | 0.098 | 0.044 | ❌ Not Supported |
 | H3 | SI → BI | 0.163 | 1.89 | 0.059 | 0.054 | ❌ Not Supported |
@@ -128,37 +156,31 @@ Discriminant validity: HTMT maximum = 0.846 (threshold < 0.90) ✅
 
 ### Requirements
 
-**R packages:**
 ```r
+# R packages (tested with R 4.6.0, seminr 2.4.2)
 install.packages(c("readxl", "dplyr", "seminr"))
-# Tested with: R 4.6.0, seminr 2.4.2
 ```
 
-### Steps
+> **Note:** The analysis script (`analysis/pls_sem_analysis.R`) requires the survey dataset, which is available upon request (see [Data Access Request](#data-access-request)). The bootstrapped outputs in `results/` can be inspected without the raw data.
+
+### Steps (once dataset is obtained)
 
 ```bash
-# 1. Clone this repository
 git clone https://github.com/wirapong/ysf-cocoa-tech-adoption.git
 cd ysf-cocoa-tech-adoption
 
-# 2. Run the PLS-SEM analysis
+# Place dataset.xlsx in the data/ directory, then run:
 Rscript analysis/pls_sem_analysis.R
-# Results are saved to results/
+# Results saved to results/
 ```
 
-> **Note:** The bootstrap step (5,000 resamples) takes approximately 5–10 minutes depending on your hardware. Set `cores = 1` if parallel processing causes issues.
-
----
-
-## Data Availability Statement
-
-The anonymized survey dataset supporting the findings of this study is openly available in this repository at [https://github.com/wirapong/ysf-cocoa-tech-adoption](https://github.com/wirapong/ysf-cocoa-tech-adoption) under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. The dataset (`data/dataset.xlsx`) contains no personally identifiable information; respondents are identified only by sequential reference numbers (`N_Ref_Org`). The complete R analysis script, bootstrapped results, and manuscript draft are provided for full reproducibility.
+> The bootstrap step (5,000 resamples) takes approximately 5–10 minutes.
 
 ---
 
 ## Citation
 
-If you use this dataset, code, or findings, please cite:
+If you use this code, results, or findings, please cite:
 
 > Lunrasri, T., & Chansanam, W. (2026). Factors influencing behavioral intention and use behavior toward a spatial precision agriculture system for cocoa cultivation among Young Smart Farmers in Thailand: A PLS-SEM approach. *[Journal Name]*. https://doi.org/[DOI]
 
@@ -180,16 +202,16 @@ If you use this dataset, code, or findings, please cite:
 
 | Component | License |
 |-----------|---------|
-| Survey data (`data/`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Analysis code (`analysis/`) | [MIT](LICENSE) |
 | Results (`results/`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Manuscript draft (`manuscript/`) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Survey dataset | **Restricted** — not publicly available; see [Data Access Request](#data-access-request) |
 
 ---
 
 ## Ethical Approval
 
-This study was conducted in accordance with the Declaration of Helsinki. Ethical approval was obtained from the [Ethics Committee / IRB name and reference number]. All participants were informed of the study's purpose and provided voluntary consent before completing the survey. No personally identifiable information was collected or stored.
+This study was conducted in accordance with the Declaration of Helsinki. Ethical approval was obtained from [Ethics Committee name and reference number]. All participants were informed of the study's purpose and provided voluntary consent before completing the survey. The raw survey dataset is not publicly shared in compliance with the conditions of the ethics approval; it is available upon request to the corresponding author for legitimate research purposes.
 
 ---
 
