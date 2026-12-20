@@ -45,11 +45,13 @@ Assoc. Prof. Dr. Wirapong Chansanam (รศ.ดร.วิระพงศ์ จ�
 Faculty of Humanities and Social Sciences, Khon Kaen University  
 Khon Kaen 40002, Thailand  
 📧 wirach@kku.ac.th
+
 **Co-Author:**  
 Asst. Prof. Dr. Lan Thi Nguyen
 Faculty of Humanities and Social Sciences, Khon Kaen University  
 Khon Kaen 40002, Thailand  
 📧 nguyenth@kku.ac.th
+
 **PhD Candidate:**  
 Tassanee Lunrasri (ทัศนีย์ ลุนราศรี)  
 Faculty of Humanities and Social Sciences, Khon Kaen University
@@ -187,13 +189,13 @@ Rscript analysis/pls_sem_analysis.R
 
 If you use this code, results, or findings, please cite:
 
-> Lunrasri, T., & Chansanam, W. (2026). Factors influencing behavioral intention and use behavior toward a spatial precision agriculture system for cocoa cultivation among Young Smart Farmers in Thailand: A PLS-SEM approach. *[Journal Name]*. https://doi.org/[DOI]
+> Lunrasri, T., Nguyen, L.T., & Chansanam, W. (2026). Factors influencing behavioral intention and use behavior toward a spatial precision agriculture system for cocoa cultivation among Young Smart Farmers in Thailand: A PLS-SEM approach. *[Journal Name]*. https://doi.org/[DOI]
 
 **BibTeX:**
 ```bibtex
 @article{lunrasri2026cocoa,
   title   = {Factors Influencing Behavioral Intention and Use Behavior Toward a Spatial Precision Agriculture System for Cocoa Cultivation Among Young Smart Farmers in Thailand: A PLS-SEM Approach},
-  author  = {Lunrasri, Tassanee and Chansanam, Wirapong},
+  author  = {Lunrasri, Tassanee, Lan Thi Nguyen, and Chansanam, Wirapong},
   journal = {[Journal Name]},
   year    = {2026},
   doi     = {[DOI]},
