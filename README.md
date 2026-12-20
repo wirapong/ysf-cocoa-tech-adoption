@@ -211,7 +211,7 @@ If you use this code, results, or findings, please cite:
 
 ## Ethical Approval
 
-This study was conducted in accordance with the Declaration of Helsinki. Ethical approval was obtained from [Ethics Committee name and reference number]. All participants were informed of the study's purpose and provided voluntary consent before completing the survey. The raw survey dataset is not publicly shared in compliance with the conditions of the ethics approval; it is available upon request to the corresponding author for legitimate research purposes.
+This study was conducted in accordance with the Declaration of Helsinki. This study received an Exemption Determination from the Khon Kaen University Ethics Committee for Human Research (KKUEC), Ref. KKU 660201.2.3/1305, dated 1 April 2026 (Protocol HE693145; Exemption Determination under Regulation 6.2 — survey research; KKUEC meeting 9/2569, 26 March 2026). All participants provided voluntary informed consent in accordance with the Declaration of Helsinki. All participants were informed of the study's purpose and provided voluntary consent before completing the survey. The raw survey dataset is not publicly shared in compliance with the conditions of the ethics approval; it is available upon request to the corresponding author for legitimate research purposes.
 
 ---
 
