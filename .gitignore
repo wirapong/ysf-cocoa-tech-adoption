@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Large internal files (not for public repo)
+tassanee_thesis.docx
+*_draft.docx
+make_docx.py
+analysis_log.txt
