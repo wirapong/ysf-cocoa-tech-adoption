@@ -85,8 +85,6 @@ ysf-cocoa-tech-adoption/
 │   ├── 08_boot_paths.csv              # Bootstrapped paths (5,000 resamples)
 │   ├── 09_boot_loadings.csv           # Bootstrapped outer loadings
 │   └── 10_boot_htmt.csv               # Bootstrapped HTMT ratios
-└── manuscript/
-    └── manuscript_draft.md            # Full manuscript draft (Markdown)
 ```
 
 ---
