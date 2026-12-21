@@ -113,6 +113,14 @@ This study applies an extended **UTAUT2** (Venkatesh, Thong, & Xu, 2012) framewo
 
 ---
 
+## Structural Model
+
+![PLS-SEM Structural Model — Spatial Precision Agriculture Adoption by Thai Young Smart Farmers](figures/PLS_SEM_Thai_YSF_Cocoa-21122026.png)
+
+*Figure 1. Extended UTAUT2 structural model for spatial precision agriculture adoption among Young Smart Farmers in Thailand (n = 331).*
+
+---
+
 ## Key Results
 
 ### Model Explanatory Power
